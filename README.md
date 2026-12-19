@@ -272,6 +272,8 @@ rotary tool on by hand before you start the job, and off after the machine has s
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-dremel-cnc-3d-printed/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=dremel-cnc-3d-printed)
 - [Bill of Material (PDF)](docs/3D%20Printed%20Desktop%20CNC%20Router%20for%20a%20Rotary%20Tool%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/3D%20Printed%20Desktop%20CNC%20Router%20for%20a%20Rotary%20Tool%20-%20Build%20Guide.pdf)
 
